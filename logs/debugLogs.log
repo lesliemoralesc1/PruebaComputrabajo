@@ -1,0 +1,27 @@
+13:23:40.118 DEBUG AUTOMATION - CONFIGURANDO DRIVER
+13:23:44.591 INFO  AUTOMATION - Seleccionando el país: Colombia
+13:23:49.733 INFO  AUTOMATION - Validando URL esperada: https://co.computrabajo.com/
+13:23:49.737 DEBUG AUTOMATION - URL actual: https://co.computrabajo.com/
+13:23:49.755 INFO  AUTOMATION - Realizando búsqueda con lugar: Guainía
+13:23:50.879 INFO  AUTOMATION - Ingresando cargo: Test Automation Engineer QA
+13:23:50.880 INFO  AUTOMATION - Ingresando cargo: Test Automation Engineer QA
+13:23:51.057 INFO  AUTOMATION - Preparando selectores dinámicos
+13:23:51.057 INFO  AUTOMATION - Verificando si el pop-up WebPush está visible...
+13:23:51.076 INFO  AUTOMATION - Pop-up detectado. Intentando cerrar...
+13:23:51.137 INFO  AUTOMATION - Pop-up cerrado correctamente.
+13:23:51.149 DEBUG AUTOMATION - Elemento invisible: By.id: pop-up-webpush-background
+13:23:51.150 INFO  AUTOMATION - Aplicando filtro de experiencia: 1 año
+13:23:51.685 INFO  AUTOMATION - Aplicando filtro de salario: Menos de $ 700.000
+13:23:52.132 INFO  AUTOMATION - Validando oferta: Test automation Engineer QA en lugar: Guainía
+13:23:52.132 INFO  AUTOMATION - Validando que la oferta 'Test automation Engineer QA' está en la ubicación: Guainía
+13:23:52.155 DEBUG AUTOMATION - Ubicación encontrada: La Guadalupe, Guainía
+13:23:52.156 INFO  AUTOMATION - Iniciando postulación a la oferta...
+13:23:52.156 INFO  AUTOMATION - Clic en el botón de opciones de la oferta.
+13:23:52.217 INFO  AUTOMATION - Clic en el botón aplicar de la oferta.
+13:23:53.672 INFO  AUTOMATION - Ingresando email: pruebaemail1@tester.com
+13:23:53.862 INFO  AUTOMATION - Esperando a que los campos del formulario estén presentes
+13:23:54.840 INFO  AUTOMATION - Completando el formulario de registro
+13:23:55.884 INFO  AUTOMATION - Presionando el botón continuar en el formulario de registro
+13:23:55.958 INFO  AUTOMATION - Validando el mensaje de error del captcha
+13:23:56.296 INFO  AUTOMATION - Mensaje mostrado: La validación de Recaptcha ha fallado. Por favor, inténtalo de nuevo.
+13:23:56.300 DEBUG AUTOMATION - CERRANDO DRIVER
